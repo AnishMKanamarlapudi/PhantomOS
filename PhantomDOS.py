@@ -74,16 +74,55 @@ while True:
     userpassword_input = input("Please enter your password to access PhantomDOS: ")
 
     if userpassword_input == userpassword:
+        print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
         print("Access granted. Welcome to PhantomDOS!")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("___________________________________________________________________")
         break
     else:
         print("Access denied. Incorrect password.")
 
+
+
+print("Hey, its me its Clippy! Welcome to PhantomDOS! I am here to help you with your commands. If you need help, type 'help' and I will show you the available commands.")
+print("")
+print("To use the DOS, you must first complete a tutorial. There is no other option.")
+print("")
+print("")
+print("")
+input("Press Enter to continue: ")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("Welcome to the PhantomDOS tutorial! In this tutorial, I will show you how to use the DOS. You will learn how to use the commands and how to navigate through the DOS. Let's get started!")
+print("Firstly, there is no gui, so navigating this computer requires you to use the command line.")
+print("Secondly, there are no files or folders, so you cannot create or delete files or folders. You can only use the commands that are available. NO FILES ANYMORE!!!! &^#%&YHU")
+print("Thirdly, there is no internet, so you cannot access the internet or any online services. You can only use the commands that are available. NO CONNECTIONS ANYMORE!!!! &^#%&YHU")
+print("Thats about it. You can type help to call me. I'm Clippy and ready to assist!")
 while True:
     command = input("C:\\Users\\" + username + "\\PhantomDOS\\System32\\PhantomDOS.exe> ")
 
     if command == "help":
-        print("Available commands: help, time, clear, exit,")
+        print("Hey, it seems as though you need help. Here are the available commands:")
+        print("help - Shows this help message")
+        print("time - Shows the current date and time")
+        print("Apps - Shows the available apps in PhantomDOS")
+        print("exit - Exits PhantomDOS and resets all of your settings. Warning")
     elif command == "time":
         show_datetime()
     elif command == "exit":
@@ -91,6 +130,40 @@ while True:
         spin(3)
         sys.exit()
     elif command == "":
-        pass  # Does nothing if the user just hits Enter, just like real Windows CMD
+        pass  
+    elif command == "Apps":
+        print("Here are the available apps in PhantomDOS:")
+        print("1. Calculator")
+        print("2. Photos")
+        print("3. Documents")
+        print("4. Music")
+        print("5. Photos")
+    elif command == "Calculator":
+        print("Launching Calculator...")
+        spin(2)
+        while True:
+            calc_command = input("C:\\Users\\" + username + "\\PhantomDOS\\System32\\Calculator.exe> ")
+            if calc_command == "exit":
+                print("Exiting Calculator...")
+                spin(2)
+                break
+            calc_input1 = input("Enter the first number")
+            calc_input2 = input("Enter the second number")
+            calc_operator = input("Choose an operation: (A)dd, (M)ultiply, (S)ubtract, (D)ivide")
+    
+    elif command == "Photos":
+        print("Launching Photos...")
+        spin(2)
+    
+    elif command == "Documents":
+        print("Launching Documents...")
+        spin(2)
+    
+    elif command == "Music":
+        print("Launching Music...")
+        spin(2)
+    
     else:
-        print(f"'{command}' is not recognized as an internal or external command.")
+        print(command + " is not recognized as an internal or external command. Try typing help to talk to Clippy! Y0U N##@ #e!P")
+
+
