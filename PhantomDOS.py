@@ -79,3 +79,18 @@ while True:
     else:
         print("Access denied. Incorrect password.")
 
+while True:
+    command = input("C:\\Users\\" + username + "\\PhantomDOS\\System32\\PhantomDOS.exe> ")
+
+    if command == "help":
+        print("Available commands: help, time, clear, exit,")
+    elif command == "time":
+        show_datetime()
+    elif command == "exit":
+        print("Shutting down PhantomDOS...")
+        spin(3)
+        sys.exit()
+    elif command == "":
+        pass  # Does nothing if the user just hits Enter, just like real Windows CMD
+    else:
+        print(f"'{command}' is not recognized as an internal or external command.")
