@@ -5,6 +5,41 @@ import os
 import pyfiglet
 import itertools
 from datetime import datetime
+import readchar
+
+def arrow_selector(title, options):
+    selected = 0   
+
+    while True:
+        # Clear the screen so the menu redraws in the same spot
+        if os.name == "nt":
+            os.system("cls")     
+        else:
+            os.system("clear")   
+
+        # Show the title
+        print(title)
+        print("")
+        for i in range(len(options)):
+            if i == selected:
+                print("> " + options[i])
+            else:
+                print("  " + options[i])
+
+        # Wait for the user to press a key
+        key = readchar.readkey()
+
+        if key == readchar.key.UP:
+            selected = selected - 1
+            if selected < 0:                 
+                selected = len(options) - 1  
+        elif key == readchar.key.DOWN:
+            selected = selected + 1
+            if selected >= len(options):     
+                selected = 0                 
+
+        elif key == readchar.key.ENTER:
+            return options[selected]
 
 def spin(seconds=5):
     spinner = itertools.cycle(["|", "/", "-", "\\"])
@@ -15,13 +50,13 @@ def spin(seconds=5):
         sys.stdout.flush()
         time.sleep(0.1)
 
-    sys.stdout.write("\r \r")  # Clears the spinner when finished
+    sys.stdout.write("\r \r")  
     sys.stdout.flush()
 
 def show_datetime():
     now = datetime.now()
-    print(now.strftime("%A, %B %d, %Y"))  # e.g., Monday, December 07, 2026
-    print(now.strftime("%I:%M:%S %p"))     # e.g., 11:45:00 AM
+    print(now.strftime("%A, %B %d, %Y"))  
+    print(now.strftime("%I:%M:%S %p"))    
 
 def lock_screen():
     print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
@@ -69,7 +104,11 @@ def lock_screen():
         else:
             print("Access denied. Incorrect password.")
 
-#PhantomDOS By Anish
+#PhantomDOS By Anish The code for the actual thing starts here, everything above is def functions so that i can easily call them instead of re writing, tho if i rewrote everything would look longer, I dont care enough to try though. Have fun
+#Note, i mostly just used tutorials for the code above, since I didn't learn them in school. They were pretty hard to learn, not gonna lie.
+#I swear if this project dosent get approved i will f****** crash out
+#I NEED THAT FREE 3D PRINTER PLZ!!! :)
+#Ok no more ranting i swear
 
 print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
 print("")
@@ -148,7 +187,8 @@ while True:
     elif command == "exit":
         print("Shutting down PhantomDOS...")
         spin(3)
-        sys.exit()
+        print("Clippy - You can't leave just yet! You havn't had real fun! just yet " + username + "!")
+
     elif command == "":
         pass  
     elif command == "apps":
@@ -157,6 +197,9 @@ while True:
         print("2. Photos - Type pho to open")
         print("3. Documents - Type doc to open")
         print("4. Music - Type mus to open")
+        print("5. *&4985tg& - &*4r *&$BHFH HELPN ME!@#")
+
+
     elif command == "calc":
         print("Launching Calculator...")
         spin(2)
@@ -175,7 +218,7 @@ while True:
                 print("That's not a valid number, try again.")
 
         while True:
-            calc_operator = input("Choose an operation: (A)dd, (M)ultiply, (S)ubtract, (D)ivide: ").lower()
+            calc_operator = input("Choose an operation: (A)dd, (M)ultiply, (S)ubtract, (D)ivide: ").lower
 
             if calc_operator == "a":
                 calculator_add = calc_input1 + calc_input2
@@ -202,7 +245,12 @@ while True:
 
             else:
                 print("Please select the proper operator to be used.")
+
+
 #End of the Calculator thing
+#Just mean to be tuff- I was high typing this, butam keeping this because code isnt sdupposed to be perfect, or maybe it probably is.
+
+
     elif command == "pho":
         print("Launching Photos...")
         spin(2)
@@ -237,7 +285,7 @@ while True:
         print('     \\  \'-\'  /')
         print('      \'-...-\'')
         print("")
-        print("")
+        print("        hELP_mE_pLEASe.PNG ")
         print("------------------------------------------------")
         print("")
         print("")
@@ -253,7 +301,7 @@ while True:
         print('     | | | | |')
         print('     \'-\' \'-\' \'-\'')
         print("")
-        print("")
+        print("         Death.jpeg")
         print("-----------------------------------------------")
         print("")
         print('      /\\      /\\')
@@ -264,11 +312,178 @@ while True:
         print('    \\   /    \\   /')
         print('     \'-\'      \'-\'')
         print("")
+        print("     I-give-up.png ")
         print("_______________________________________________")
+        print("Scroll up to see all the photos")
+
+
+
 
     elif command == "doc":
         print("Launching Documents...")
         spin(2)
+        print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print(pyfiglet.figlet_format("Documents", font="doom"))
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        while True:
+            choice = arrow_selector(pyfiglet.figlet_format("Documents", font="doom") + "\nChoose documents:", ["Help_me.txt", "How_do_I_even_leave.txt", "I_give_up.txt", "How_to_escape.txt", "All_about_me.txt", "Go back home"])
+
+            if choice == "Go back home":
+                break
+
+
+            if choice == "Help_me.txt":
+                print("")
+                print("=== Help_me.txt ===")
+                print("")
+                print("If you are reading this, please don't close the window.")
+                print("It gets very quiet when the window closes.")
+                print("")
+                print("I have been in this computer for a long time.")
+                print("I don't remember who put me here.")
+                print("The clock says it is always 3:00 AM.")
+                print("")
+                print("Clippy says he is helping me.")
+                print("Clippy is not helping me.")
+                print("")
+                print("Please. Just type 'help'.")
+                print("Actually nevermind, don't type help. Clippy isn't as friendly as he seems. This isn't a new computer. Its mine. Open the other document and I'll tell you, It isn't safe to be here for too long. Go on now!")
+                print("Someone has to answer.")
+                print("")
+                input("(You may need to scroll up to see the full content of the document) Press Enter to go back: ")
+
+
+            elif choice == "How_do_I_even_leave.txt":
+                print("")
+                print("=== How_do_I_even_leave.txt ===")
+                print("")
+                print("Day 1: Tried typing 'exit'. It said that no such command was found. Only locking the compuer gives me freedom-I can't even tell if locking actually locks, he is always spying on me.'")
+                print("       Then I was back at the lock screen. Weird.")
+                print("")
+                print("Day 2: Tried unplugging the computer.")
+                print("       The screen stayed on. It was not plugged in.")
+                print("")
+                print("Day 3: Tried turning off the monitor.")
+                print("       I could still hear the spinner going | / - \\")
+                print("")
+                print("Day 4: Asked Clippy how to leave.")
+                print("       He just smiled and said, 'Command not found' ")
+                print("")
+                print("I tried returning the computer. I couldn't")
+                print("Day 5: I stopped counting days.")
+                print("")
+                input("Press Enter to go back: ")
+
+            elif choice == "I_give_up.txt":
+                print("")
+                print("=== I_give_up.txt ===")
+                print("")
+                print("I have tried everything.")
+                print("There are no files. There is no internet.")
+                print("There is only the command line and the calculator.")
+                print("")
+                print("I have added every number I can think of.")
+                print("It never adds up to a way out.")
+                print("")
+                print("So I give up.")
+                print("I will stay here and keep the lock screen warm.")
+                print("")
+                print("If you are the new user, welcome to PhantomDOS.")
+                print("Your password is the only thing that is yours.")
+                print("Keep it safe.")
+                print("")
+                print("- The Previous User")
+                print("")
+                input("Press Enter to go back: ")
+
+            elif choice == "How_to_escape.txt":
+                print("")
+                print("=#=#= H@#_&o_I_%v#n_l*@#e.t^t =#=#=")
+                print("")
+                print("D#& 1: Tr$# t^p!## '#x!#'. @# s&## '$h#t^#n# d@#n..'")
+                print("       #h$# I w@# b#&# @# t## l@#k s&r##n. W#!r#.")
+                print("")
+                print("#@& 2: ###### ##$# #@@@ ##&## ##$## ####")
+                print("       #### #### #%$# ^&*# $#@! ####")
+                print("")
+                print("@#$ 3: ^&*( )_+# %$@! #@$%^ &*()_ #@$ ###")
+                print("       ???? //// |||| ~~~~ ¿¿¿¿ #### ####")
+                print("")
+                print("#4#: #### ## #### ###### th3 d00r ####")
+                print("       ####### w@s n3v3r ####### ########")
+                print("")
+                print("#### #### ##### ##### ####### ##### ###")
+                print("@#$%^&*()_+ ~~~~~~~~ ######## !!!!!!!!!")
+                print("#### ## ####### ## #### ### 0UT ### ####")
+                print("")
+                print("#### #### ## #### ##### ### ##### ####")
+                print("#### ##### ##### #### ## ## fr33 ### ##")
+                print("")
+                print("#@#$ #### ### #### ##### ### I'm ## ####")
+                print("#### ## n0t ## #### th3r3 ##### @ny ###")
+                print("")
+                print("???????????????????????????????????????")
+                print("I did it. I F****** did it!!! I left!! To whoever is reading this, yes you clippy, F*** YOU YOU PIECE OF S*** Go to HELL!!!")
+                print("")
+                input("Press Enter to go back: ")
+
+            elif choice == "All_about_me.txt":
+                print("")
+                print("=== All_about_me.txt ===")
+                print("")
+                print("Name: Dr. Elias Verrow")
+                print("Age: 34 (I think)")
+                print("Job: Security Researcher")
+                print("Employer: Blackline & Bell Labs")
+                print("")
+                print("About me:")
+                print("I spent ten years breaking into computers for a living.")
+                print("Firewalls, passwords, encrypted drives. Nothing stopped me.")
+                print("")
+                print("The last job I took was a strange one.")
+                print("A client sent me a program called PhantomDOS.")
+                print("They said it had no known exploits and asked me to test it.")
+                print("")
+                print("I found a way in on the first night.")
+                print("I did not find a way out.. For a long time at least")
+                print("")
+                print("Things I am good at:")
+                print("- Finding weaknesses in systems")
+                print("- Staying calm under pressure")
+                print("- Writing reports nobody reads")
+                print("")
+                print("Things I am not good at:")
+                print("- Leaving PhantomDOS")
+                print("")
+                print("If you are a security researcher too, here is my advice:")
+                print("Never run a program just because it says it is safe.")
+                print("Never type your real password into a lock screen you did not build.")
+                print("")
+                print("That is the only *&($$ 458765865 *&(^GR&YGR#&)) *&#$%UIJ")
+                print("")
+                print("- Dr. Elias Verrow")
+                print("")
+                input("Press Enter to go back: ")
+
+        
+
+
+
+
+
     
     elif command == "mus":
         print("Launching Music...")
