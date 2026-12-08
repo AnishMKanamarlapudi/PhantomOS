@@ -153,15 +153,19 @@ while True:
         pass  
     elif command == "apps":
         print("Here are the available apps in PhantomDOS:")
-        print("1. Calculator")
-        print("2. Photos")
-        print("3. Documents")
-        print("4. Music")
-        print("5. Photos")
-    elif command == "calculator":
+        print("1. Calculator - Type calc to open")
+        print("2. Photos - Type pho to open")
+        print("3. Documents - Type doc to open")
+        print("4. Music - Type mus to open")
+    elif command == "calc":
         print("Launching Calculator...")
         spin(2)
-
+        print("Previous calculations:")
+        print("0.134 + 89")
+        print("How to escape")
+        print("Shut-Down??")
+        print("help")
+        print("   ")
         while True:
             try:
                 calc_input1 = int(input("Enter the first number: "))
@@ -198,18 +202,80 @@ while True:
 
             else:
                 print("Please select the proper operator to be used.")
-
-    elif command == "Photos":
+#End of the Calculator thing
+    elif command == "pho":
         print("Launching Photos...")
         spin(2)
-    
-    elif command == "Documents":
+        print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print("")
+        print(pyfiglet.figlet_format("Photos", font="doom"))
+        print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+        print("")
+        print('      .-""""-.')
+        print('     / .----. \\')
+        print('    / /      \\ \\')
+        print('   | |  .-.   | |')
+        print('   | | (o o)  | |')
+        print('   | |  \'-\'   | |')
+        print('    \\ \\  _   / /')
+        print('     \\ `\' `\' /')
+        print('      \'-. .-\'')
+        print('        | |')
+        print('      .-\' \'-.')
+        print('     /  .-.  \\')
+        print('')
+        print('    |  (   )  |')
+        print('     \\  \'-\'  /')
+        print('      \'-...-\'')
+        print("")
+        print("")
+        print("------------------------------------------------")
+        print("")
+        print("")
+        print('   .-"""""""-.')
+        print('  /           \\')
+        print(' |  .---. .---. |')
+        print(' |  |o  | |  o| |')
+        print(' |  \'---\' \'---\' |')
+        print(' |      / \\      |')
+        print(' |     /   \\     |')
+        print('  \\   \'-----\'   /')
+        print('   \'.  _   _  .\'')
+        print('     | | | | |')
+        print('     \'-\' \'-\' \'-\'')
+        print("")
+        print("")
+        print("-----------------------------------------------")
+        print("")
+        print('      /\\      /\\')
+        print('     /  \\____/  \\')
+        print('    /  o      o  \\')
+        print('   |      __      |')
+        print('   |     /  \\     |')
+        print('    \\   /    \\   /')
+        print('     \'-\'      \'-\'')
+        print("")
+        print("_______________________________________________")
+
+    elif command == "doc":
         print("Launching Documents...")
         spin(2)
     
-    elif command == "Music":
+    elif command == "mus":
         print("Launching Music...")
         spin(2)
     
     else:
         print(command + " is not recognized as an internal or external command. Try typing help to talk to Clippy! Y0U N##@ #e!P")
+
+
+
