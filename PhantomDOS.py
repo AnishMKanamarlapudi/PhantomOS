@@ -141,6 +141,23 @@ userpassword = input("Please enter a password for your computer: ")
 print("")
 print("Thank you for entering your information " + username + ". Please wait while we set up PhantomDOS for you.")
 print("")
+while True:
+    try:
+        user_age = int(input("Enter your age. You must be at least 18 to setup: "))
+        if user_age >= 18:
+            print("You can continue with setup! ")
+            print("")
+            break
+        if user_age < 18:
+            print("You are too young! Enter an age of at least 18, though I would never tell you to lie tho. ;) ")
+            spin(2)
+            sys.exit()
+
+    except ValueError:
+        print("Enter a valid character. (Hint: Enter a number)")
+
+
+
 spin(5)
 print("Setup complete! You can now use PhantomDOS. Enjoy!")
 lock_screen()
@@ -157,26 +174,34 @@ print("")
 print("")
 print("")
 print("")
-print("Welcome to the PhantomDOS tutorial! In this tutorial, I will show you how to use the DOS. You will learn how to use the commands and how to navigate through the DOS. Let's get started!")
-print("")
-print("Firstly, there is no gui, so navigating this computer requires you to use the command line.")
-print("")
-print("Secondly, there are no files or folders, so you cannot create or delete files or folders. You can only use the commands that are available. NO FILES ANYMORE!!!! &^#%&YHU")
-print("")
-print("Thirdly, there is no internet, so you cannot access the internet or any online services. You can only use the commands that are available. NO CONNECTIONS ANYMORE!!!! &^#%&YHU")
-print("")
-print("Thats about it. You can type 'help' to call me. I'm Clippy and ready to assist!")
-print("")
-print("")
-print("")
-print("")
-print("")
-print("")
-print("")
-print("")
-print("")
+
+print("Welcome to the PhantomDOS tutorial! In this tutorial, I will show you how to use the DOS. You will learn how to use the commands and how to navigate through the DOS. Let's get started! Press enter after each step to continue")
+
 print("")
 
+input("Firstly, there is no gui, so navigating this computer requires you to use the command line.")
+
+print("")
+
+input("Secondly, there are no files or folders, so you cannot create or delete files or folders. You can only use the commands that are available. NO FILES ANYMORE!!!! &^#%&YHU")
+
+print("")
+
+input("Thirdly, there is no internet, so you cannot access the internet or any online services. You can only use the commands that are available. NO CONNECTIONS ANYMORE!!!! &^#%&YHU")
+
+print("")
+
+input("Thats about it. You can type 'help' to call me. I'm Clippy and ready to assist!")
+print("")
+print("")
+print("")
+print(pyfiglet.figlet_format("Terminal", font="doom"))
+print("")
+print("")
+print("")
+print("")
+print("")
+print("Clippy - You can first type help or apps to obtain more commands. Try checking out music or photos! Whatever you do, DO NOT CHECK DOCUENTS! Anyway, type apps to open apps. Have fun with your new PC! ")
 
 while True:
     command = input("C:\\Users\\" + username + "\\PhantomDOS\\System32\\PhantomDOS.exe> ")
