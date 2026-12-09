@@ -130,7 +130,18 @@ print("")
 print("")
 print("")
 print("_______________________________________________________________________")
-input("Press Enter to continue: ")
+while True:
+    akjgef = input("Press Enter to continue: ")
+    if akjgef != "":
+        print("Only put enter into the field, nothing else")
+        print("")
+        
+    elif akjgef == "":
+        print("")
+        print("")
+        break
+
+
 print("Welcome to the PhantomDOS Setup. Salutations from your new PC. Below, please enter your the USERNAME and PASSWORD if needed. A password is optional to access PhantomDOS. If you do not want a password, leave the password field blank.")
 print("")
 username = input("Please enter your username: ")
@@ -148,10 +159,13 @@ while True:
             print("You can continue with setup! ")
             print("")
             break
-        if user_age < 18:
+        elif user_age < 18:
             print("You are too young! Enter an age of at least 18, though I would never tell you to lie tho. ;) ")
-            spin(2)
-            sys.exit()
+
+        elif user_age >= 70:
+            print("Age too large. Just kidding, just surprised that you are even reviewing my game. You can continue tho! :)")
+            break
+        
 
     except ValueError:
         print("Enter a valid character. (Hint: Enter a number)")
