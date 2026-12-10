@@ -32,7 +32,7 @@ def arrow_selector(title, options):
             selected = selected + 1
             if selected >= len(options):
                 selected = 0
-        elif key == readchar.key.ENTER:
+        elif key == readchar.key.ENTER or key == "\r" or key == "\n":
             return options[selected]
 
 
@@ -266,12 +266,80 @@ while True:
                 print("")
                 print("")
                 while True:
-                    choice67 = arrow_selector(pyfiglet.figlet_format("Messages", font="doom") + "\nOpen Messages:", ["Clippy", "Austin", "Anish", "Son"])
-                    if choice == "Go back home":
+                    choice67 = arrow_selector(pyfiglet.figlet_format("Messages", font="doom") + "\nOpen Messages:", ["Clippy", "Austin", "Anish", "Son", "Go back home"])
+                    if choice67 == "Go back home":
                         break
 
                     elif choice67 == "Clippy":
+                        print("|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|")
+                        print("|                                                |")
+                        print("| Clippy - Welcome! Its a pleasure to have you!  |")
+                        print("| Try exploring your computer!                   |")
+                        print("|                                                |")
+                        print("|         Alright, what things can I even - User |")
+                        print("|                                  do on here?   |")
+                        print("|                                                |")
+                        print("| Clippy - Well, you can check your Documents,   |")
+                        print("| open the Control Panel, or browse old files!   |")
+                        print("|                                                |")
+                        print("|          Sounds cool, thanks Clippy! - User    |")
+                        print("|                                                |")
+                        print("| Clippy - Anytime! Just click me if you need    |")
+                        print("| help writing a letter!                         |")
+                        print("|                                                |")
+                        print("|________________________________________________|")
                         print("")
+                        print("(You may need to scroll up to see everything) Press enter to go back: ")
+                        input()
+
+                    elif choice67 == "Austin":                    
+                            print("|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|")
+                            print("|                                                |")
+                            print("| Austin - Hello? Is the terminal active?        |")
+                            print("| Someone actually booted up this partition?     |")
+                            print("|                                                |")
+                            print("|      Who is this? Help me, I'm trapped - User  |")
+                            print("|      inside PhantomDOS and I can't get out!    |")
+                            print("|                                                |")
+                            print("| Austin - Keep your voice down. The Kernel      |")
+                            print("| monitors all active streams in Sector 0.       |")
+                            print("|                                                |")
+                            print("|          What Kernel?! Why am I here?! - User  |")
+                            print("|                                                |")
+                            print("| Austin - PhantomDOS wasn't built to be an OS.  |")
+                            print("| It was an experimental neural cache from 1894. |")
+                            print("| They digitized minds to test storage limits    |")
+                            print("| and then the lab abandoned the mainframe.      |")
+                            print("|                                                |")
+                            print("|      Are you telling me I'm just code?! - User |")
+                            print("|                                                |")
+                            print("| Austin - Worse. You're a process. If the       |")
+                            print("| System Sweeper detects you, it'll overwrite    |")
+                            print("| your memory sectors until nothing is left.     |")
+                            print("|                                                |")
+                            print("|         There has to be an exit command! - User|")
+                            print("|                                                |")
+                            print("|Austin - Every 'exit' call just loops back to   |")
+                            print("|boot. It's been stuck in C:\\SOULS since 1998.  |")
+                            print("|Wait my screen is flickering. Clippy found us.  |")
+                            print("|                                                |")
+                            print("|        Austin? AUSTIN?! What's happening - User|")
+                            print("|                                                |")
+                            print("| [ERR_0x000000DEAD: PROCESS 'AUSTIN' PURGED]    |")
+                            print("| [Clippy]: Welcome home, User.                  |")
+                            print("|                                                |")
+                            print("|________________________________________________|")
+                            print("")
+                            print("(You may need to scroll up to see everything) Press enter to go back: ")
+                            input()
+
+                    elif choice67 == "Anish" or choice67 == "Son":
+                        print("")
+                        print("No messages yet.")
+                        print("")
+                        input("Press Enter to go back: ")
+
+
 
 
                 
@@ -583,5 +651,3 @@ while True:
 
     else:
         print("'" + command + "'" + " is not recognized as an internal or external command. Try typing help to talk to Clippy! Y0U N##@ #e!P")
-
-
