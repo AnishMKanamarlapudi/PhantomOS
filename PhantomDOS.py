@@ -306,14 +306,6 @@ while True:
                 print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
                 print("")
                 print("")
-                print("")
-                print("")
-                print("")
-                print("")
-                print("")
-                print("")
-                print("")
-                print("")
                 print(pyfiglet.figlet_format("Photos", font="doom"))
                 print("")
                 print("")
@@ -390,7 +382,6 @@ while True:
                 print("")
                 print("")
                 print("")
-
                 while True:
                     choice = arrow_selector(pyfiglet.figlet_format("Documents", font="doom") + "\nChoose documents:", ["Help_me.txt", "How_do_I_even_leave.txt", "I_give_up.txt", "How_to_escape.txt", "All_about_me.txt", "Go back home"])
                     if choice == "Go back home":
@@ -495,9 +486,6 @@ while True:
                         print("")
                         input("Press Enter to go back: ")
 
-
-
-
                     elif choice == "All_about_me.txt":
                         print("")
                         print("=== All_about_me.txt ===")
@@ -536,7 +524,7 @@ while True:
                         print("")
                         input("Press Enter to go back: ")
 
-#THis is El Musico 
+#THis is El Musico LA peace
 
             elif choice_for_apps == "Music":
                 print("Launching Music...")
@@ -546,8 +534,10 @@ while True:
                 print("")
                 print("")
                 print("")
-                print(pyfiglet.figlet_format("Lock Screen", font="doom"))
+                print(pyfiglet.figlet_format("Music", font="doom"))
                 print("")
+                print("")
+                print("Your music")
                 print("")
                 
 
