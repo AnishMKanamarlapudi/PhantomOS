@@ -214,8 +214,6 @@ print("")
 print("Clippy - You can first type help or apps to obtain more commands. Try checking out apps or command! Have fun with your new PC! ")
 print("")
 while True:
-    print(pyfiglet.figlet_format("Terminal", font="doom"))
-
     command = input("C:\\Users\\" + username + "\\PhantomDOS\\System32\\PhantomDOS.exe> ")
 
     if command == "help":
@@ -251,9 +249,35 @@ while True:
     elif command == "apps":
         print("Here are the available apps in PhantomDOS:")
         while True:
-            choice_for_apps = arrow_selector("Apps", ["Calculator", "Photos", "Documents", "Music", "Go back home", "Messages"])
+            choice_for_apps = arrow_selector("Apps", ["Calculator", "Photos", "Documents", "Music", "Messages", "Go back home",])
             if choice_for_apps == "Go back home":
                 break
+
+
+            #Start of the messages app, its pretty hard to code i think
+            elif choice_for_apps == "Messages":
+                print("Launching messages...")
+                spin(2)
+                print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+                print("")
+                print("")
+                print("")
+                print(pyfiglet.figlet_format("Messages", font="doom"))
+                print("")
+                print("")
+                while True:
+                    choice67 = arrow_selector(pyfiglet.figlet_format("Messages", font="doom") + "\nOpen Messages:", ["Clippy", "Austin", "Anish", "Son"])
+                    if choice == "Go back home":
+                        break
+
+                    elif choice67 == "Clippy":
+                        print("")
+
+
+                
+
+
+            
 
 
             elif choice_for_apps == "Calculator":
@@ -428,7 +452,7 @@ while True:
                         print("I tried returning the computer. I couldn't")
                         print("Day 5: I stopped counting days.")
                         print("")
-                        input("Press Enter to go back: ")
+                        input("(You may need to scroll up to see the full content of the document) Press Enter to go back: ")
 
 
 
@@ -452,7 +476,7 @@ while True:
                         print("")
                         print("- The Previous User")
                         print("")
-                        input("Press Enter to go back: ")
+                        input("(You may need to scroll up to see the full content of the document) Press Enter to go back: ")
 
 
                     elif choice == "How_to_escape.txt":
@@ -484,7 +508,7 @@ while True:
                         print("???????????????????????????????????????")
                         print("I did it. I F****** did it!!! I left!! To whoever is reading this, yes you clippy, F*** YOU YOU PIECE OF S*** Go to HELL!!!")
                         print("")
-                        input("Press Enter to go back: ")
+                        input("(You may need to scroll up to see the full content of the document) Press Enter to go back: ")
 
                     elif choice == "All_about_me.txt":
                         print("")
@@ -522,7 +546,7 @@ while True:
                         print("")
                         print("- Dr. Elias Verrow")
                         print("")
-                        input("Press Enter to go back: ")
+                        input("(You may need to scroll up to see the full content of the document) Press Enter to go back: ")
 
 #THis is El Musico LA peace
 
