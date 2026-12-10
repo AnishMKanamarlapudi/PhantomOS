@@ -162,7 +162,7 @@ while True:
         elif user_age < 18:
             print("You are too young! Enter an age of at least 18, though I would never tell you to lie tho. ;) ")
 
-        elif user_age >= 70:
+        elif user_age > 70:
             print("Age too large. Just kidding, just surprised that you are even reviewing my game. You can continue tho! :)")
             break
         
@@ -175,7 +175,6 @@ while True:
 spin(5)
 print("Setup complete! You can now use PhantomDOS. Enjoy!")
 lock_screen()
-print("Hey, its me its Clippy! Welcome to PhantomDOS! I am here to help you with your commands. If you need help, type 'help' and I will show you the available commands.")
 print("")
 print("To use the DOS, you must first complete a tutorial. There is no other option.")
 print("")
@@ -193,7 +192,7 @@ print("Welcome to the PhantomDOS tutorial! In this tutorial, I will show you how
 
 print("")
 
-input("Firstly, there is no gui, so navigating this computer requires you to use the command line.")
+input("Firstly, there is no gui (Graphical User Interface), so navigating this computer requires you to use the command line.")
 
 print("")
 
@@ -206,20 +205,21 @@ input("Thirdly, there is no internet, so you cannot access the internet or any o
 print("")
 
 input("Thats about it. You can type 'help' to call me. I'm Clippy and ready to assist!")
+print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
 print("")
 print("")
 print("")
 print(pyfiglet.figlet_format("Terminal", font="doom"))
 print("")
+print("Clippy - You can first type help or apps to obtain more commands. Try checking out apps or command! Have fun with your new PC! ")
 print("")
-print("")
-print("")
-print("")
-print("Clippy - You can first type help or apps to obtain more commands. Try checking out music or photos! Whatever you do, DO NOT CHECK DOCUENTS! Anyway, type apps to open apps. Have fun with your new PC! ")
-
 while True:
+    print(pyfiglet.figlet_format("Terminal", font="doom"))
+
     command = input("C:\\Users\\" + username + "\\PhantomDOS\\System32\\PhantomDOS.exe> ")
+
     if command == "help":
+
         print("Hey, it seems as though you need help. Here are the available commands:")
         print("help - Shows this help message")
         print("time - Shows the current date and time")
@@ -251,7 +251,7 @@ while True:
     elif command == "apps":
         print("Here are the available apps in PhantomDOS:")
         while True:
-            choice_for_apps = arrow_selector("Apps", ["Calculator", "Photos", "Documents", "Music", "Go back home"])
+            choice_for_apps = arrow_selector("Apps", ["Calculator", "Photos", "Documents", "Music", "Go back home", "Messages"])
             if choice_for_apps == "Go back home":
                 break
 
@@ -539,11 +539,25 @@ while True:
                 print("")
                 print("Your music")
                 print("")
-                
-
+                input("Press Enter to continue: ")
+                print("")
+                print("Queue")
+                print("|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|")
+                print("| Now playing  - help me by &^$UY$^&^   |")
+                print("|                                       |")
+                print("|                Next up                |")
+                print("|   ♢ When Can I leave - &&^%&#        |")
+                print("|   ♢ There is nothing we can do - *&$ |")
+                print("|   ♢ Take life easy - %^%^&           |")
+                print("|   ♢ Goodbye - &^^%&()                |")
+                print("|   ♢ I can't take it anymore - ^%$&%  |")
+                print("|                                       |")
+                print("|_______________________________________|")
 
                 input("Press Enter to go back: ")
 
 
     else:
         print("'" + command + "'" + " is not recognized as an internal or external command. Try typing help to talk to Clippy! Y0U N##@ #e!P")
+
+

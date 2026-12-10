@@ -5,4 +5,6 @@ From the awardwinning Anish Studios(Not real for copyright reasons):
 Enjoy the game.
 
 Non-Spoiler recap
-[This game is basically you as a user exploring your computer in PhantomDOS, lomg before Gui's existed. However, you learn the twisted fate about the things yu encounter during the time on your computer. This takes a long time to finish btw! Hope you enjoy my game!]
+[This game is basically you as a user exploring your computer in PhantomDOS, lomg before Gui's existed. However, you learn the twisted fate about the things yu encounter during the time on your computer. This takes a long time t
+
+o finish btw! Hope you enjoy my game!]
