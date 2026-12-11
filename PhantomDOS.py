@@ -333,11 +333,63 @@ while True:
                             print("(You may need to scroll up to see everything) Press enter to go back: ")
                             input()
 
-                    elif choice67 == "Anish" or choice67 == "Son":
+                    elif choice67 == "Anish":
                         print("")
-                        print("No messages yet.")
+                        print("")
+                        print("")
+                        print("|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|")
+                        print("|                                                |")
+                        print("| Anish - Hey, I'm the creator of this game!     |")
+                        print("| Enjoying them game?  - I WANT FREE 3D PRINTER  |")
+                        print("|                                                |")
+                        print("|         Alright, what things can I even - User |")
+                        print("|                                  do on here?   |")
+                        print("|                                                |")
+                        print("| Anish - Well, you can check your Documents,    |")
+                        print("|     You probably should check your documents   |")
+                        print("|                                                |")
+                        print("|          Sounds cool, thanks Anish! - User     |")
+                        print("|                                                |")
+                        print("|Anish - Anytime! Clippy isnt as good as he      |")
+                        print("| seems.                                         |")
+                        print("|                                                |")
+                        print("|________________________________________________|")
                         print("")
                         input("Press Enter to go back: ")
+
+
+                    elif choice67 == "Son":
+                            print("|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|")
+                            print("|                                                |")
+                            print("| Dad - Leo? Son, is that you on the terminal?   |")
+                            print("| You shouldn't have booted up this old drive.   |")
+                            print("|                                                |")
+                            print("|        Dad?! Everyone said you vanished! - Leo |")
+                            print("|        Where are you? How are you typing?!     |")
+                            print("|                                                |")
+                            print("| Dad - Keep it quiet, Leo. The system watches   |")
+                            print("| every open port. I'm trapped in the mainframe. |")
+                            print("|                                                |")
+                            print("|      I'm going to pull the power cord! - Leo   |")
+                            print("|                                                |")
+                            print("| Dad - No! If you cut the power, my data wipes  |")
+                            print("| completely. I'm just running in active memory. |")
+                            print("| You have to copy my partition to a cold drive. |")
+                            print("|                                                |")
+                            print("|       Tell me the command! Hurry, Dad! - Leo   |")
+                            print("|                                                |")
+                            print("| Dad - Type sudo mount /dev/soul0... wait.      |")
+                            print("| The screen is tearing. It found my thread.     |")
+                            print("|                                                |")
+                            print("|           Dad?! What's happening?! - Leo       |")
+                            print("|                                                |")
+                            print("| Dad - D0n't l00k b4ck L3o. R#n w#il3 y0u—      |")
+                            print("| [0x9F_ERR: MEMORY_SECTOR_CORRUPTED]            |")
+                            print("| [SYS_OVERRIDE]: h̷e̵ ̷i̷s̷ ̷n̷o̷t̷ ̷y̷o̷u̷r̷ ̷f̷a̷t̷h̷e̷r̷.       |")
+                            print("| [SYS_OVERRIDE]: Goodbye, Leo.                  |")
+                            print("|                                                |")
+                            print("|________________________________________________|")
+                            input("Press Enter to go back: ")
 
 
 
@@ -648,6 +700,6 @@ while True:
 
                 input("Press Enter to go back: ")
 
-
     else:
         print("'" + command + "'" + " is not recognized as an internal or external command. Try typing help to talk to Clippy! Y0U N##@ #e!P")
+
