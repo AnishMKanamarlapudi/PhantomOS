@@ -150,7 +150,16 @@ print("Note: keep your password something memorable, but not something which oth
 print("")
 userpassword = input("Please enter a password for your computer: ")
 print("")
-print("Thank you for entering your information " + username + ". Please wait while we set up PhantomDOS for you.")
+while True:
+    password_verify = input("Please enter your password again to verify: ")
+    if password_verify == userpassword:
+        print("")
+        print("Thanks for verifying your password!")
+        break
+    else:
+        print("Wrong! Try again.")
+
+print("")
 print("")
 while True:
     try:
@@ -161,16 +170,19 @@ while True:
             break
         elif user_age < 18:
             print("You are too young! Enter an age of at least 18, though I would never tell you to lie tho. ;) ")
-
+            print("")
         elif user_age > 70:
             print("Age too large. Just kidding, just surprised that you are even reviewing my game. You can continue tho! :)")
+            print("")
             break
+
         
 
     except ValueError:
         print("Enter a valid character. (Hint: Enter a number)")
 
-
+print("")
+print("Thank you for entering your information " + username + ". Please wait while we set up PhantomDOS for you.")
 
 spin(5)
 print("Setup complete! You can now use PhantomDOS. Enjoy!")
@@ -192,15 +204,15 @@ print("Welcome to the PhantomDOS tutorial! In this tutorial, I will show you how
 
 print("")
 
-input("Firstly, there is no gui (Graphical User Interface), so navigating this computer requires you to use the command line.")
+input("Firstly, there is no gui (Graphical User Interface), so navigating this computer requires you to use the command line: ")
 
 print("")
 
-input("Secondly, there are no files or folders, so you cannot create or delete files or folders. You can only use the commands that are available. NO FILES ANYMORE!!!! &^#%&YHU")
+input("Secondly, there are no files or folders, so you cannot create or delete files or folders. You can only use the commands that are available. NO FILES ANYMORE!!!! &^#%&YHU: ")
 
 print("")
 
-input("Thirdly, there is no internet, so you cannot access the internet or any online services. You can only use the commands that are available. NO CONNECTIONS ANYMORE!!!! &^#%&YHU")
+input("Thirdly, there is no internet, so you cannot access the internet or any online services. You can only use the commands that are available. NO CONNECTIONS ANYMORE!!!! &^#%&YHU: ")
 
 print("")
 
@@ -213,6 +225,9 @@ print(pyfiglet.figlet_format("Terminal", font="doom"))
 print("")
 print("Clippy - You can first type help or apps to obtain more commands. Try checking out apps or command! Have fun with your new PC! ")
 print("")
+print("Once you are finished exploring all of the game, type the command 'stage2' to progress! ")
+print("")
+
 while True:
     command = input("C:\\Users\\" + username + "\\PhantomDOS\\System32\\PhantomDOS.exe> ")
 
@@ -224,12 +239,31 @@ while True:
         print("Apps - Shows the available apps in PhantomDOS")
         print("lock - Locks PhantomDOS and returns to the lock screen")
         print("exit - Exits PhantomDOS and resets all of your settings. Warning: Only use if you wish to reset the game and your progress!")
-    
+        print("stage2 - continues to the second stage of the game once you are done exploring around!")
     
     elif command == "time":
         show_datetime()
-    
-    
+
+    elif command == "stage2":
+        print("")
+        try:
+            user_stage2_confirm = int(input("Are you sure that you would like to progress to stage 2 of the game? You cannot come back here again! Type 1 for yes and 2 for no: "))
+            if user_stage2_confirm == "1":
+                print("Starting stage 2")
+                spin(2)
+
+
+            elif user_stage2_confirm == "2":
+                print("Alright, going back.")
+                print("")
+                input("Press enter to go back: ")
+
+        except ValueError:
+            print("Type either one of the options!")
+        
+        
+
+
     elif command == "lock":
         print("Locking PhantomDOS...")
         spin(2)
@@ -239,7 +273,7 @@ while True:
     elif command == "exit":
         print("Shutting down PhantomDOS...")
         spin(3)
-        print("Clippy - You can't leave just yet! You havn't had real fun! just yet " + username + "! ZYOU CANNOT LEAVE!!")
+        print("Clippy - You can't leave just yet! You havn't had real fun! just yet " + username + "! YOU CANNOT LEAVE!!")
     
     
     elif command == "":
@@ -252,6 +286,8 @@ while True:
             choice_for_apps = arrow_selector("Apps", ["Calculator", "Photos", "Documents", "Music", "Messages", "Go back home",])
             if choice_for_apps == "Go back home":
                 break
+
+            #Eladeselasobinubaliapasoninalitdabarygoesihopiminacorazonrightkepgoinrigtyobak
 
 
             #Start of the messages app, its pretty hard to code i think
@@ -385,20 +421,11 @@ while True:
                             print("|                                                |")
                             print("| Dad - D0n't l00k b4ck L3o. R#n w#il3 y0u—      |")
                             print("| [0x9F_ERR: MEMORY_SECTOR_CORRUPTED]            |")
-                            print("| [SYS_OVERRIDE]: h̷e̵ ̷i̷s̷ ̷n̷o̷t̷ ̷y̷o̷u̷r̷ ̷f̷a̷t̷h̷e̷r̷.       |")
+                            print("| [SYS_OVERRIDE]: h̷e̵ ̷i̷s̷ ̷n̷o̷t̷ ̷y̷o̷u̷r̷ ̷f̷a̷t̷h̷e̷r̷.         |")
                             print("| [SYS_OVERRIDE]: Goodbye, Leo.                  |")
                             print("|                                                |")
                             print("|________________________________________________|")
                             input("Press Enter to go back: ")
-
-
-
-
-                
-
-
-            
-
 
             elif choice_for_apps == "Calculator":
                 print("Launching Calculator...")
@@ -441,7 +468,6 @@ while True:
                         print("Please select the proper operator to be used.")
                 input("Press Enter to go back: ")
 
-
 #Just mean to be tuff- I was high typing this, but am keeping this because code isnt sdupposed to be perfect, or maybe it probably is. I really couldn't care less man.
             
             elif choice_for_apps == "Photos":
@@ -450,62 +476,68 @@ while True:
                 print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
                 print("")
                 print("")
-                print(pyfiglet.figlet_format("Photos", font="doom"))
-                print("")
-                print("")
-                print("")
-                print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
-                print("")
-                print(' .-""""-.')
-                print(' / .----. \\')
-                print(' / / \\ \\')
-                print(' | | .-. | |')
-                print(' | | (o o) | |')
-                print(' | | \'-\' | |')
-                print(' \\ \\ _ / /')
-                print(' \\ `\' `\' /')
-                print(' \'-. .-\'')
-                print('    | |')
-                print(' .-\' \'-.')
-                print(' / .-. \\')
-                print(' |      \\')
-                print(' | ( ) |')
-                print(' \\ \'-\' /')
-                print(' \'-...-\'')
-                print("")
-                print(" hELP_mE_pLEASe.PNG ")
-                print("------------------------------------------------")
-                print("")
-                print("")
-                print(' .-"""""""-.')
-                print(' /          \\')
-                print(' | .---. .---. |')
-                print(' | |o | | o| |')
-                print(' | \'---\' \'---\' |')
-                print(' | / \\ |')
-                print(' | / \\ |')
-                print(' \\ \'-----\' /')
-                print(' \'. _ _ .\'')
-                print(' | | | | |')
-                print(' \'-\' \'-\' \'-\'')
-                print("")
-                print(" Death.jpeg")
-                print("-----------------------------------------------")
-                print("")
-                print(' /\\ /\\')
-                print(' / \\____/ \\')
-                print(' / o o \\')
-                print(' | __ |')
-                print(' | / \\ |')
-                print(' \\ / \\ /')
-                print(' \'-\' \'-\'')
-                print("")
-                print(" I-give-up.png ")
-                print("_______________________________________________")
-                print("Scroll up to see all the photos")
-                input("Press Enter to go back: ")
+                while True:
+                    choice = arrow_selector(pyfiglet.figlet_format("Photos", font="doom") + "\nChoose photos:", ["hELP_mE_pLEASe.PNG", "Death.jpeg", "I-give-up.png", "Go back "])
+                    if choice == "Go back home":
+                        break
+                    elif choice == "hELP_mE_pLEASe.PNG":
+                        print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+                        print("")
+                        print(' .-""""-.')
+                        print(' / .----. \\')
+                        print(' / / \\ \\')
+                        print(' | | .-. | |')
+                        print(' | | (o o) | |')
+                        print(' | | \'-\' | |')
+                        print(' \\ \\ _ / /')
+                        print(' \\ `\' `\' /')
+                        print(' \'-. .-\'')
+                        print('    | |')
+                        print(' .-\' \'-.')
+                        print(' / .-. \\')
+                        print(' |      \\')
+                        print(' | ( ) |')
+                        print(' \\ \'-\' /')
+                        print(' \'-...-\'')
+                        print("")
+                        print(" hELP_mE_pLEASe.PNG ")
+                        print("___________________________________________________________)")
+                        input("Press enter to go back: ")
 
+                    elif choice == "Death.jpeg":
+                        print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+                        print("")
+                        print(' .-"""""""-.')
+                        print(' /          \\')
+                        print(' | .---. .---. |')
+                        print(' | |o | | o| |')
+                        print(' | \'---\' \'---\' |')
+                        print(' | / \\ |')
+                        print(' | / \\ |')
+                        print(' \\ \'-----\' /')
+                        print(' \'. _ _ .\'')
+                        print(' | | | | |')
+                        print(' \'-\' \'-\' \'-\'')
+                        print("")
+                        print(" Death.jpeg")
+                        print("_________________________________________________")
+                        input("Press enter to go back: ")
 
+                    elif choice == "I-give-up.png":
+                        print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+                        print("")
+                        print(' /\\ /\\')
+                        print(' / \\____/ \\')
+                        print(' / o o \\')
+                        print(' | __ |')
+                        print(' | / \\ |')
+                        print(' \\ / \\ /')
+                        print(' \'-\' \'-\'')
+                        print("")
+                        print(" I-give-up.png ")
+                        print("_______________________________________________")
+                        print("")
+                        input("Press Enter to go back: ")
 
             elif choice_for_apps == "Documents":
                 print("Launching Documents...")
@@ -557,7 +589,7 @@ while True:
                         print("")
                         print("=== How_do_I_even_leave.txt ===")
                         print("")
-                        print("Day 1: Tried typing 'exit'. It said that no such command was found. Only locking the compuer gives me freedom-I can't even tell if locking actually locks, he is always spying on me.'")
+                        print("Day 1: Tried typing 'exit'. It said that I hadn't had enough fun just yet. Only locking the compuer gives me freedom-I can't even tell if locking actually locks, he is always spying on me.'")
                         print(" Then I was back at the lock screen. Weird.")
                         print("")
                         print("Day 2: Tried unplugging the computer.")
