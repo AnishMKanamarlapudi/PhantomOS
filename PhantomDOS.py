@@ -108,6 +108,7 @@ def lock_screen():
             break
         else:
             print("Access denied. Incorrect password.")
+    
 #PhantomDOS By Anish The code for the actual thing starts here, everything above is def functions so that i can easily call them instead of re writing, tho if i rewrote everything would look longer, I dont care enough to try though. Have fun
 #Note, i mostly just used tutorials for the code above, since I didn't learn them in school. They were pretty hard to learn, not gonna lie.
 #I swear if this project dosent get approved i will f****** crash out
@@ -228,6 +229,7 @@ print("")
 print("Once you are finished exploring all of the game, type the command 'stage2' to progress! ")
 print("")
 
+
 while True:
     command = input("C:\\Users\\" + username + "\\PhantomDOS\\System32\\PhantomDOS.exe> ")
 
@@ -246,19 +248,19 @@ while True:
 
     elif command == "stage2":
         print("")
-        try:
-            user_stage2_confirm = int(input("Are you sure that you would like to progress to stage 2 of the game? You cannot come back here again! Type 1 for yes and 2 for no: "))
-            if user_stage2_confirm == "1":
-                print("Starting stage 2")
-                spin(2)
+        user_stage2_confirm = int(input("Are you sure that you would like to progress to stage 2 of the game? You cannot come back here again! Type 1 for yes and 2 for no: "))
+        if user_stage2_confirm == 1:
+            print("Starting stage 2")
+            spin(2)
+            break
 
 
-            elif user_stage2_confirm == "2":
-                print("Alright, going back.")
-                print("")
-                input("Press enter to go back: ")
+        elif user_stage2_confirm == 2:
+            print("Alright, going back.")
+            print("")
+            input("Press enter to go back: ")
 
-        except ValueError:
+        else:
             print("Type either one of the options!")
         
         
@@ -477,7 +479,7 @@ while True:
                 print("")
                 print("")
                 while True:
-                    choice = arrow_selector(pyfiglet.figlet_format("Photos", font="doom") + "\nChoose photos:", ["hELP_mE_pLEASe.PNG", "Death.jpeg", "I-give-up.png", "Go back "])
+                    choice = arrow_selector(pyfiglet.figlet_format("Photos", font="doom") + "\nChoose photos:", ["hELP_mE_pLEASe.PNG", "Death.jpeg", "I-give-up.png", "Go back home"])
                     if choice == "Go back home":
                         break
                     elif choice == "hELP_mE_pLEASe.PNG":
@@ -735,3 +737,42 @@ while True:
     else:
         print("'" + command + "'" + " is not recognized as an internal or external command. Try typing help to talk to Clippy! Y0U N##@ #e!P")
 
+print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("Clippy - Welcome to Stage 2 of the game!")
+print("")
+print("In this stage, you will have to complete a few tasks to progress to the final level.")
+print("")
+print("You wanna leave?, finish whatever I tell you and you get to go home! :) I'll keep an eye on you, good luck!")
+print("")
+print("")
+while True:
+    command2 = input("C:\\System32\\Stage2> ")
+
+    if command2 == "help":
+        print("")
+        print("Here are the avaliable commands:")
+        print("'task' - checks all of your avaliable tasks.")
+        print("'help' - prints this help command")
+        print("'exit' - Attempts to exit.")
+        print("lock - locks the OS.")
+
+
+    elif command2 == "lock":
+        print("Locking...")
+        spin(2)
+        lock_screen()
+
+    elif command2 == "exit":
+        print("Shutting down...")
+        spin(2)
+        print("Not Yet. The time hasn't arrived yet for you to leave, " + username + ".")
