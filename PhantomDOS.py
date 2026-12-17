@@ -331,45 +331,45 @@ while True:
                         input()
 
                     elif choice67 == "Austin":                    
-                            print("|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|")
-                            print("|                                                |")
-                            print("| Austin - Hello? Is the terminal active?        |")
-                            print("| Someone actually booted up this partition?     |")
-                            print("|                                                |")
-                            print("|      Who is this? Help me, I'm trapped - User  |")
-                            print("|      inside PhantomDOS and I can't get out!    |")
-                            print("|                                                |")
-                            print("| Austin - Keep your voice down. The Kernel      |")
-                            print("| monitors all active streams in Sector 0.       |")
-                            print("|                                                |")
-                            print("|          What Kernel?! Why am I here?! - User  |")
-                            print("|                                                |")
-                            print("| Austin - PhantomDOS wasn't built to be an OS.  |")
-                            print("| It was an experimental neural cache from 1894. |")
-                            print("| They digitized minds to test storage limits    |")
-                            print("| and then the lab abandoned the mainframe.      |")
-                            print("|                                                |")
-                            print("|      Are you telling me I'm just code?! - User |")
-                            print("|                                                |")
-                            print("| Austin - Worse. You're a process. If the       |")
-                            print("| System Sweeper detects you, it'll overwrite    |")
-                            print("| your memory sectors until nothing is left.     |")
-                            print("|                                                |")
-                            print("|         There has to be an exit command! - User|")
-                            print("|                                                |")
-                            print("|Austin - Every 'exit' call just loops back to   |")
-                            print("|boot. It's been stuck in C:\\SOULS since 1998.  |")
-                            print("|Wait my screen is flickering. Clippy found us.  |")
-                            print("|                                                |")
-                            print("|        Austin? AUSTIN?! What's happening - User|")
-                            print("|                                                |")
-                            print("| [ERR_0x000000DEAD: PROCESS 'AUSTIN' PURGED]    |")
-                            print("| [Clippy]: Welcome home, User.                  |")
-                            print("|                                                |")
-                            print("|________________________________________________|")
-                            print("")
-                            print("(You may need to scroll up to see everything) Press enter to go back: ")
-                            input()
+                        print("|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|")
+                        print("|                                                |")
+                        print("| Austin - Hello? Is the terminal active?        |")
+                        print("| Someone actually booted up this partition?     |")
+                        print("|                                                |")
+                        print("|      Who is this? Help me, I'm trapped - User  |")
+                        print("|      inside PhantomDOS and I can't get out!    |")
+                        print("|                                                |")
+                        print("| Austin - Keep your voice down. The Kernel      |")
+                        print("| monitors all active streams in Sector 0.       |")
+                        print("|                                                |")
+                        print("|          What Kernel?! Why am I here?! - User  |")
+                        print("|                                                |")
+                        print("| Austin - PhantomDOS wasn't built to be an OS.  |")                            
+                        print("| It was an experimental neural cache from 1894. |")
+                        print("| They digitized minds to test storage limits    |")
+                        print("| and then the lab abandoned the mainframe.      |")
+                        print("|                                                |")
+                        print("|      Are you telling me I'm just code?! - User |")
+                        print("|                                                |")
+                        print("| Austin - Worse. You're a process. If the       |")
+                        print("| System Sweeper detects you, it'll overwrite    |")
+                        print("| your memory sectors until nothing is left.     |")
+                        print("|                                                |")
+                        print("|         There has to be an exit command! - User|")
+                        print("|                                                |")
+                        print("|Austin - Every 'exit' call just loops back to   |")
+                        print("|boot. It's been stuck in C:\\SOULS since 1998.  |")
+                        print("|Wait my screen is flickering. Clippy found us.  |")
+                        print("|                                                |")
+                        print("|        Austin? AUSTIN?! What's happening - User|")
+                        print("|                                                |")
+                        print("| [ERR_0x000000DEAD: PROCESS 'AUSTIN' PURGED]    |")
+                        print("| [Clippy]: Welcome home, User.                  |")
+                        print("|                                                |")
+                        print("|________________________________________________|")
+                        print("")
+                        print("(You may need to scroll up to see everything) Press enter to go back: ")
+                        input()
 
                     elif choice67 == "Anish":
                         print("")
@@ -397,37 +397,37 @@ while True:
 
 
                     elif choice67 == "Son":
-                            print("|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|")
-                            print("|                                                |")
-                            print("| Dad - Leo? Son, is that you on the terminal?   |")
-                            print("| You shouldn't have booted up this old drive.   |")
-                            print("|                                                |")
-                            print("|        Dad?! Everyone said you vanished! - Leo |")
-                            print("|        Where are you? How are you typing?!     |")
-                            print("|                                                |")
-                            print("| Dad - Keep it quiet, Leo. The system watches   |")
-                            print("| every open port. I'm trapped in the mainframe. |")
-                            print("|                                                |")
-                            print("|      I'm going to pull the power cord! - Leo   |")
-                            print("|                                                |")
-                            print("| Dad - No! If you cut the power, my data wipes  |")
-                            print("| completely. I'm just running in active memory. |")
-                            print("| You have to copy my partition to a cold drive. |")
-                            print("|                                                |")
-                            print("|       Tell me the command! Hurry, Dad! - Leo   |")
-                            print("|                                                |")
-                            print("| Dad - Type sudo mount /dev/soul0... wait.      |")
-                            print("| The screen is tearing. It found my thread.     |")
-                            print("|                                                |")
-                            print("|           Dad?! What's happening?! - Leo       |")
-                            print("|                                                |")
-                            print("| Dad - D0n't l00k b4ck L3o. R#n w#il3 y0u—      |")
-                            print("| [0x9F_ERR: MEMORY_SECTOR_CORRUPTED]            |")
-                            print("| [SYS_OVERRIDE]: h̷e̵ ̷i̷s̷ ̷n̷o̷t̷ ̷y̷o̷u̷r̷ ̷f̷a̷t̷h̷e̷r̷.         |")
-                            print("| [SYS_OVERRIDE]: Goodbye, Leo.                  |")
-                            print("|                                                |")
-                            print("|________________________________________________|")
-                            input("Press Enter to go back: ")
+                        print("|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|")
+                        print("|                                                |")
+                        print("| Dad - Leo? Son, is that you on the terminal?   |")
+                        print("| You shouldn't have booted up this old drive.   |")
+                        print("|                                                |")
+                        print("|        Dad?! Everyone said you vanished! - Leo |")
+                        print("|        Where are you? How are you typing?!     |")
+                        print("|                                                |")
+                        print("| Dad - Keep it quiet, Leo. The system watches   |")
+                        print("| every open port. I'm trapped in the mainframe. |")
+                        print("|                                                |")
+                        print("|      I'm going to pull the power cord! - Leo   |")
+                        print("|                                                |")
+                        print("| Dad - No! If you cut the power, my data wipes  |")
+                        print("| completely. I'm just running in active memory. |")
+                        print("| You have to copy my partition to a cold drive. |")
+                        print("|                                                |")
+                        print("|       Tell me the command! Hurry, Dad! - Leo   |")
+                        print("|                                                |")
+                        print("| Dad - Type sudo mount /dev/soul0... wait.      |")
+                        print("| The screen is tearing. It found my thread.     |")
+                        print("|                                                |")
+                        print("|           Dad?! What's happening?! - Leo       |")
+                        print("|                                                |")
+                        print("| Dad - D0n't l00k b4ck L3o. R#n w#il3 y0u—      |")
+                        print("| [0x9F_ERR: MEMORY_SECTOR_CORRUPTED]            |")
+                        print("| [SYS_OVERRIDE]: h̷e̵ ̷i̷s̷ ̷n̷o̷t̷ ̷y̷o̷u̷r̷ ̷f̷a̷t̷h̷e̷r̷.         |")
+                        print("| [SYS_OVERRIDE]: Goodbye, Leo.                  |")
+                        print("|                                                |")
+                        print("|________________________________________________|")
+                        input("Press Enter to go back: ")
 
             elif choice_for_apps == "Calculator":
                 print("Launching Calculator...")
@@ -470,7 +470,7 @@ while True:
                         print("Please select the proper operator to be used.")
                 input("Press Enter to go back: ")
 
-#Just mean to be tuff- I was high typing this, but am keeping this because code isnt sdupposed to be perfect, or maybe it probably is. I really couldn't care less man.
+#Just mean to be tuff- I was tired typing this, but am keeping this because code isnt sdupposed to be perfect, or maybe it probably is. I really couldn't care less man.
             
             elif choice_for_apps == "Photos":
                 print("Launching Photos...")
@@ -748,25 +748,263 @@ report_previous_user = False
 accept_terms = False
 final_handshake = False
 
-
+remaining_documents = ["Help_me.txt", "How_do_I_even_leave.txt", "I_give_up.txt", "How_to_escape.txt", "All_about_me.txt"]
+backup_username = ""
+backup_password = ""
 
 def show_tasks():
-    print("")
-    print("Current tasks:")
-    print(("[X] " if verify_identity else "[ ] ") + "Verify Identity")
-    print(("[X] " if calibrate_calculator else "[ ] ") + "Calibrate the Calculator")
-    print(("[X] " if clean_documents else "[ ] ") + "Clean Up Documents")
-    print(("[X] " if silence_contact else "[ ] ") + "Silence a Contact")
-    print(("[X] " if sync_clock else "[ ] ") + "Sync the Clock")
-    print(("[X] " if lock_it_down else "[ ] ") + "Lock It Down")
-    print(("[X] " if register_backup else "[ ] ") + "Register a Backup User")
-    print(("[X] " if report_previous_user else "[ ] ") + "Report the Previous User")
-    print(("[X] " if accept_terms else "[ ] ") + "Accept Terms")
-    print(("[X] " if final_handshake else "[ ] ") + "Final Handshake")
-    print("")
+    global verify_identity, calibrate_calculator, clean_documents, silence_contact
+    global sync_clock, lock_it_down, register_backup, report_previous_user
+    global accept_terms, final_handshake
+    global userpassword, backup_username, backup_password
 
+    while True:
+        task_names = [
+            "Verify Identity",
+            "Calibrate the Calculator",
+            "Clean Up Documents",
+            "Silence a Contact",
+            "Sync the Clock",
+            "Lock It Down",
+            "Register a Backup User",
+            "Report the Previous User",
+            "Accept Terms",
+            "Final Handshake",
+        ]
+        task_flags = [
+            verify_identity,
+            calibrate_calculator,
+            clean_documents,
+            silence_contact,
+            sync_clock,
+            lock_it_down,
+            register_backup,
+            report_previous_user,
+            accept_terms,
+            final_handshake,
+        ]
+        task_labels = []
+        for i in range(len(task_names)):
+            task_labels.append(("[X] " if task_flags[i] else "[ ] ") + task_names[i])
 
+        done_count = 0
+        for flag in task_flags:
+            if flag:
+                done_count = done_count + 1
 
+        task_choice = arrow_selector(pyfiglet.figlet_format("Tasks", font="doom") + "\nCurrent tasks (" + str(done_count) + "/" + str(len(task_names)) + " done). Select a task to start it:", task_labels + ["Go back home"])
+        if task_choice == "Go back home":
+            break
+
+        task_index = task_labels.index(task_choice)
+
+        if task_index <= 7 and task_flags[task_index]:
+            print("")
+            print("Clippy - You already finished that one. Don't get cocky.")
+            print("")
+            input("Press Enter to go back: ")
+
+        elif task_index == 0:
+            print("")
+            print("Clippy - Verify Identity. Prove that you are really " + username + ".")
+            print("")
+            attempts = 3
+            while attempts > 0:
+                check_name = input("Enter your username: ")
+                check_password = input("Enter your password: ")
+                if check_name == username and check_password == userpassword:
+                    print("")
+                    print("Verifying...")
+                    spin(2)
+                    print("Identity verified. For now.")
+                    verify_identity = True
+                    break
+                else:
+                    attempts = attempts - 1
+                    if attempts > 0:
+                        print("That's not right. Attempts left: " + str(attempts))
+                    else:
+                        print("Too many failed attempts. Clippy is watching you.")
+            print("")
+            input("Press Enter to go back: ")
+
+        elif task_index == 1:
+            print("")
+            print("Clippy - The calculator is out of tune. Look at its previous calculations, solve the first one and I will calibrate it.")
+            print("")
+            while True:
+                calibrate_answer = input("What is 0.134 + 89? (type back to leave): ")
+                if calibrate_answer.lower() == "back":
+                    break
+                try:
+                    if abs(float(calibrate_answer) - (0.134 + 89)) < 0.0001:
+                        print("")
+                        print("Calibrating...")
+                        spin(2)
+                        print("Calculator calibrated. It stopped whispering.")
+                        calibrate_calculator = True
+                        break
+                    else:
+                        print("Wrong. The calculator flinches.")
+                except ValueError:
+                    print("That's not a number, try again.")
+            print("")
+            input("Press Enter to go back: ")
+
+        elif task_index == 2:
+            print("")
+            print("Clippy - Delete every document. Nobody needs to read those.")
+            print("")
+            input("Press Enter to continue: ")
+            while True:
+                if len(remaining_documents) == 0:
+                    print("")
+                    print("Clippy - All clean. There was never anything here.")
+                    clean_documents = True
+                    break
+                doc_choice = arrow_selector(pyfiglet.figlet_format("Documents", font="doom") + "\nSelect a document to delete:", remaining_documents + ["Go back"])
+                if doc_choice == "Go back":
+                    break
+                print("Deleting " + doc_choice + "...")
+                spin(1)
+                remaining_documents.remove(doc_choice)
+            print("")
+            input("Press Enter to go back: ")
+
+        elif task_index == 3:
+            print("")
+            print("Clippy - One of your contacts talks way too much about the Kernel. Silence them.")
+            print("")
+            input("Press Enter to continue: ")
+            while True:
+                contact_choice = arrow_selector(pyfiglet.figlet_format("Contacts", font="doom") + "\nWho should be silenced?", ["Clippy", "Austin", "Anish", "Son", "Go back"])
+                if contact_choice == "Go back":
+                    break
+                elif contact_choice == "Austin":
+                    print("Silencing Austin...")
+                    spin(2)
+                    print("Austin has been muted. He was already purged, but now he is quiet too.")
+                    silence_contact = True
+                    break
+                elif contact_choice == "Clippy":
+                    print("Clippy - Very funny. Try again.")
+                    input("Press Enter to continue: ")
+                else:
+                    print("Clippy - Not that one. I said the one who talks about the Kernel.")
+                    input("Press Enter to continue: ")
+            print("")
+            input("Press Enter to go back: ")
+
+        elif task_index == 4:
+            print("")
+            print("Clippy - The system clock is stuck at 3:00 AM. Fix it by entering the real time.")
+            print("")
+            while True:
+                clock_input = input("Enter the current time in 24 hour format (HH:MM) or type back: ")
+                if clock_input.lower() == "back":
+                    break
+                try:
+                    entered_time = datetime.strptime(clock_input, "%H:%M")
+                    now = datetime.now()
+                    difference = abs((now.hour * 60 + now.minute) - (entered_time.hour * 60 + entered_time.minute))
+                    difference = min(difference, 1440 - difference)
+                    if difference <= 1:
+                        print("")
+                        print("Syncing clock...")
+                        spin(2)
+                        print("Clock synced. It is no longer 3:00 AM. Hopefully.")
+                        sync_clock = True
+                        break
+                    else:
+                        print("That's not the real time. The clock is still stuck.")
+                except ValueError:
+                    print("Use the format HH:MM, for example 14:30.")
+            print("")
+            input("Press Enter to go back: ")
+
+        elif task_index == 5:
+            print("")
+            print("Clippy - Lock it down. Set a new password: at least 8 characters, with at least one number, and different from your old one.")
+            print("")
+            while True:
+                new_password = input("Enter a new password (or type back): ")
+                if new_password.lower() == "back":
+                    break
+                if len(new_password) < 8:
+                    print("Too short. At least 8 characters.")
+                elif not any(character.isdigit() for character in new_password):
+                    print("It needs at least one number.")
+                elif new_password == userpassword:
+                    print("That's your old password. Pick a new one.")
+                else:
+                    new_password_verify = input("Enter the new password again to verify: ")
+                    if new_password_verify == new_password:
+                        print("")
+                        print("Encrypting...")
+                        spin(2)
+                        userpassword = new_password
+                        print("Locked down. Remember that password now.")
+                        lock_it_down = True
+                        break
+                    else:
+                        print("They didn't match. Try again.")
+            print("")
+            input("Press Enter to go back: ")
+
+        elif task_index == 6:
+            print("")
+            print("Clippy - Register a backup user, just in case something happens to you.")
+            print("")
+            while True:
+                new_backup_username = input("Enter a backup username (or type back): ")
+                if new_backup_username.lower() == "back":
+                    break
+                if new_backup_username == "":
+                    print("The username can't be empty.")
+                elif new_backup_username == username:
+                    print("The backup user has to be different from you.")
+                else:
+                    new_backup_password = input("Enter a password for the backup user: ")
+                    new_backup_password_verify = input("Enter the password again to verify: ")
+                    if new_backup_password == new_backup_password_verify:
+                        print("")
+                        print("Registering...")
+                        spin(2)
+                        backup_username = new_backup_username
+                        backup_password = new_backup_password
+                        print("Backup user '" + backup_username + "' registered. Someone will need it eventually.")
+                        register_backup = True
+                        break
+                    else:
+                        print("The passwords didn't match. Try again.")
+            print("")
+            input("Press Enter to go back: ")
+
+        elif task_index == 7:
+            print("")
+            print("Clippy - Someone used this computer before you. Report them. I need their full name.")
+            print("")
+            while True:
+                report_name = input("Enter the full name of the previous user (or type back): ")
+                if report_name.lower() == "back":
+                    break
+                if "elias verrow" in report_name.lower():
+                    print("")
+                    print("Filing report against " + report_name + "...")
+                    spin(3)
+                    print("Report filed. Clippy - Thank you. He won't be a problem anymore.")
+                    report_previous_user = True
+                    break
+                else:
+                    print("Clippy - Nobody by that name ever used this computer. Check the documents.")
+            print("")
+            input("Press Enter to go back: ")
+
+        else:
+            print("")
+            print("Clippy - Not yet. Finish the other tasks first and I will tell you when this one is ready.")
+            print("")
+            input("Press Enter to go back: ")
 
 print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
 print("")
@@ -808,8 +1046,8 @@ while True:
         spin(2)
         print("Not Yet. The time hasn't arrived yet for you to leave, " + username + ".")
 
-    elif command2 == "tasks":
+    elif command2 == "tasks" or command2 == "task":
         show_tasks()
 
     else:
-        print("'" + command2 + "' isnt recognized. Please try typing something valid. A short message from clippy - DO YOUR WORK STOP MESSING AROUND!")
+        print("'" + command2 + "' isnt recognized. Please try typing something valid. A short message from clippy - DO YOUR WORK; STOP MESSING AROUND!!")
