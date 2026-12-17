@@ -737,6 +737,37 @@ while True:
     else:
         print("'" + command + "'" + " is not recognized as an internal or external command. Try typing help to talk to Clippy! Y0U N##@ #e!P")
 
+verify_identity = False
+calibrate_calculator = False
+clean_documents = False
+silence_contact = False
+sync_clock = False
+lock_it_down = False
+register_backup = False
+report_previous_user = False
+accept_terms = False
+final_handshake = False
+
+
+
+def show_tasks():
+    print("")
+    print("Current tasks:")
+    print(("[X] " if verify_identity else "[ ] ") + "Verify Identity")
+    print(("[X] " if calibrate_calculator else "[ ] ") + "Calibrate the Calculator")
+    print(("[X] " if clean_documents else "[ ] ") + "Clean Up Documents")
+    print(("[X] " if silence_contact else "[ ] ") + "Silence a Contact")
+    print(("[X] " if sync_clock else "[ ] ") + "Sync the Clock")
+    print(("[X] " if lock_it_down else "[ ] ") + "Lock It Down")
+    print(("[X] " if register_backup else "[ ] ") + "Register a Backup User")
+    print(("[X] " if report_previous_user else "[ ] ") + "Report the Previous User")
+    print(("[X] " if accept_terms else "[ ] ") + "Accept Terms")
+    print(("[X] " if final_handshake else "[ ] ") + "Final Handshake")
+    print("")
+
+
+
+
 print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
 print("")
 print("")
@@ -776,3 +807,9 @@ while True:
         print("Shutting down...")
         spin(2)
         print("Not Yet. The time hasn't arrived yet for you to leave, " + username + ".")
+
+    elif command2 == "tasks":
+        show_tasks()
+
+    else:
+        print("'" + command2 + "' isnt recognized. Please try typing something valid. A short message from clippy - DO YOUR WORK STOP MESSING AROUND!")
