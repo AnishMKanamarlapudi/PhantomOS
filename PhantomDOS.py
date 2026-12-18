@@ -226,10 +226,17 @@ print(pyfiglet.figlet_format("Terminal", font="doom"))
 print("")
 print("Clippy - You can first type help or apps to obtain more commands. Try checking out apps or command! Have fun with your new PC! ")
 print("")
-print("Once you are finished exploring all of the game, type the command 'stage2' to progress! ")
+print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+print("Psst, hey I'm ELias, you may be wondering who I am and why I'm in your PC. Go to apps and read all of the documents!")
 print("")
-
-
+print("Open all the apps, please!")
+print("")
+print("I'm gonna need you to help me leave. Try typing the 'exit' command, clippy won't allow you to leave! I was stuck in here, just like you.")
+print("")
+print("Anyway, it isn't safe for me to be here. I'll explain later.")
+print("")
+print("Once you have explored through, start the command 'kernel_start' to boot into a lower partition. It is much safe for me and you there!")
+print("")
 while True:
     command = input("C:\\Users\\" + username + "\\PhantomDOS\\System32\\PhantomDOS.exe> ")
 
@@ -241,16 +248,16 @@ while True:
         print("Apps - Shows the available apps in PhantomDOS")
         print("lock - Locks PhantomDOS and returns to the lock screen")
         print("exit - Exits PhantomDOS and resets all of your settings. Warning: Only use if you wish to reset the game and your progress!")
-        print("stage2 - continues to the second stage of the game once you are done exploring around!")
+        print("kernel_start - continues to the second stage of the game once you are done exploring around!")
     
     elif command == "time":
         show_datetime()
 
-    elif command == "stage2":
+    elif command == "kernel_start":
         print("")
-        user_stage2_confirm = int(input("Are you sure that you would like to progress to stage 2 of the game? You cannot come back here again! Type 1 for yes and 2 for no: "))
+        user_stage2_confirm = int(input("Thank you, choose quickly, clippy will terminate my process, destroying the only hope of you escaping. Type 1 for yes and 2 for no: "))
         if user_stage2_confirm == 1:
-            print("Starting stage 2")
+            print("Entering the kernel")
             spin(2)
             break
 
@@ -736,7 +743,7 @@ while True:
 
     else:
         print("'" + command + "'" + " is not recognized as an internal or external command. Try typing help to talk to Clippy! Y0U N##@ #e!P")
-
+#This is the dict for all of the tasks, obsiosly they all start out as false
 verify_identity = False
 calibrate_calculator = False
 clean_documents = False
@@ -747,6 +754,7 @@ register_backup = False
 report_previous_user = False
 accept_terms = False
 final_handshake = False
+#SPacer
 
 remaining_documents = ["Help_me.txt", "How_do_I_even_leave.txt", "I_give_up.txt", "How_to_escape.txt", "All_about_me.txt"]
 backup_username = ""
@@ -783,6 +791,7 @@ def show_tasks():
             accept_terms,
             final_handshake,
         ]
+
         task_labels = []
         for i in range(len(task_names)):
             task_labels.append(("[X] " if task_flags[i] else "[ ] ") + task_names[i])
@@ -806,7 +815,7 @@ def show_tasks():
 
         elif task_index == 0:
             print("")
-            print("Clippy - Verify Identity. Prove that you are really " + username + ".")
+            print("Elias - Verify Identity. Prove that you are really " + username + ".")
             print("")
             attempts = 3
             while attempts > 0:
@@ -830,7 +839,7 @@ def show_tasks():
 
         elif task_index == 1:
             print("")
-            print("Clippy - The calculator is out of tune. Look at its previous calculations, solve the first one and I will calibrate it.")
+            print("Elias - The calculator is out of tune. Look at its previous calculations, solve the first one and I will calibrate it.")
             print("")
             while True:
                 calibrate_answer = input("What is 0.134 + 89? (type back to leave): ")
@@ -853,13 +862,13 @@ def show_tasks():
 
         elif task_index == 2:
             print("")
-            print("Clippy - Delete every document. Nobody needs to read those.")
+            print("Elias - Delete every document. Clippy dosen't need to read those.")
             print("")
             input("Press Enter to continue: ")
             while True:
                 if len(remaining_documents) == 0:
                     print("")
-                    print("Clippy - All clean. There was never anything here.")
+                    print("Elias - All clean. There was never anything here.")
                     clean_documents = True
                     break
                 doc_choice = arrow_selector(pyfiglet.figlet_format("Documents", font="doom") + "\nSelect a document to delete:", remaining_documents + ["Go back"])
@@ -873,7 +882,7 @@ def show_tasks():
 
         elif task_index == 3:
             print("")
-            print("Clippy - One of your contacts talks way too much about the Kernel. Silence them.")
+            print("Elias - One of my contacts talks way too much about the Kernel. Silence them for me please!")
             print("")
             input("Press Enter to continue: ")
             while True:
@@ -887,28 +896,25 @@ def show_tasks():
                     silence_contact = True
                     break
                 elif contact_choice == "Clippy":
-                    print("Clippy - Very funny. Try again.")
+                    print("Elias - Very funny. Try again.")
                     input("Press Enter to continue: ")
                 else:
-                    print("Clippy - Not that one. I said the one who talks about the Kernel.")
+                    print("Elias - Not that one. I said the one who talks about the Kernel. If clippy know about this vulnerability, we will be dead!")
                     input("Press Enter to continue: ")
             print("")
             input("Press Enter to go back: ")
 
         elif task_index == 4:
             print("")
-            print("Clippy - The system clock is stuck at 3:00 AM. Fix it by entering the real time.")
+            print("Elias - The system clock is stuck at 3:00 AM. Fix it by entering the real time. (Enter 2:30 PM, the time of PhantomDOS's creation. Type it in military time!)")
             print("")
             while True:
                 clock_input = input("Enter the current time in 24 hour format (HH:MM) or type back: ")
                 if clock_input.lower() == "back":
                     break
                 try:
-                    entered_time = datetime.strptime(clock_input, "%H:%M")
-                    now = datetime.now()
-                    difference = abs((now.hour * 60 + now.minute) - (entered_time.hour * 60 + entered_time.minute))
-                    difference = min(difference, 1440 - difference)
-                    if difference <= 1:
+                    entered_time = datetime.strptime(clock_input.strip(), "%H:%M")
+                    if entered_time.hour == 14 and entered_time.minute == 30:
                         print("")
                         print("Syncing clock...")
                         spin(2)
@@ -916,15 +922,15 @@ def show_tasks():
                         sync_clock = True
                         break
                     else:
-                        print("That's not the real time. The clock is still stuck.")
+                        print("That's not the correct time. The clock is still stuck.")
                 except ValueError:
-                    print("Use the format HH:MM, for example 14:30.")
+                    print("Use the format HH:MM, for example 14:30. (In military time)")
             print("")
             input("Press Enter to go back: ")
 
         elif task_index == 5:
             print("")
-            print("Clippy - Lock it down. Set a new password: at least 8 characters, with at least one number, and different from your old one.")
+            print("Elias - Lock it down. Set a new password: at least 8 characters, with at least one number, and different from your old one.")
             print("")
             while True:
                 new_password = input("Enter a new password (or type back): ")
@@ -956,7 +962,7 @@ def show_tasks():
             print("Clippy - Register a backup user, just in case something happens to you.")
             print("")
             while True:
-                new_backup_username = input("Enter a backup username (or type back): ")
+                new_backup_username = input("Enter a backup username (or type back to exit): ")
                 if new_backup_username.lower() == "back":
                     break
                 if new_backup_username == "":
@@ -982,7 +988,7 @@ def show_tasks():
 
         elif task_index == 7:
             print("")
-            print("Clippy - Someone used this computer before you. Report them. I need their full name.")
+            print("Elias - I've used this computer before you. Type my full name which if you forgot is Elias Verrow. This is to unlock the full admin permissions which I had previously. ")
             print("")
             while True:
                 report_name = input("Enter the full name of the previous user (or type back): ")
@@ -990,13 +996,14 @@ def show_tasks():
                     break
                 if "elias verrow" in report_name.lower():
                     print("")
-                    print("Filing report against " + report_name + "...")
+                    print("Registering the admin permissions " + report_name + "...")
                     spin(3)
-                    print("Report filed. Clippy - Thank you. He won't be a problem anymore.")
+                    print("Filed. Elias - Thank you. You now have direct acess to PhantomDOS's lower management system. This will be important in the battle against clippy!")
                     report_previous_user = True
                     break
                 else:
-                    print("Clippy - Nobody by that name ever used this computer. Check the documents.")
+                    print("System - Nobody by that name ever used this computer. Check the documents.")
+
             print("")
             input("Press Enter to go back: ")
 
@@ -1006,7 +1013,7 @@ def show_tasks():
             print("")
             input("Press Enter to go back: ")
 
-print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
 print("")
 print("")
 print("")
@@ -1017,15 +1024,32 @@ print("")
 print("")
 print("")
 print("")
-print("Clippy - Welcome to Stage 2 of the game!")
+print("Elias - Welcome to the kernel, Clippy won't have too much acess here, so we are safe. Better to be safe than sorry!")
 print("")
-print("In this stage, you will have to complete a few tasks to progress to the final level.")
+print("In this stage, you will have to complete a few tasks to fight PhantomDOS. Right now, if clippy know that we are here, we both will be purged. Completing these gains confidence and power for us.")
 print("")
-print("You wanna leave?, finish whatever I tell you and you get to go home! :) I'll keep an eye on you, good luck!")
+print("Elias Verrow -  Shh, don't make too much noise. Clippy can hear us! Right now, we are in the kernel. I hope that you explored through and read everything previously correctly, you will need the info to start")
+print("")
+print("Complete a couple tasks and we'll be prepared to fight clippy! Your soul is on the line.")
+print("")
+print("Mine? The person talking to you is a backup of my soul. I've escaped multiple years ago! I wonder what Elias would be doing now, probably with his grandkids. *Wipes eyes")
+print("")
+print("It's ok, its just that it's just that I know this is all my fault, but I can't do anything about it")
+print("")
+input("Press enter to start: ")
+print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+spin(2)
 print("")
 print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+
 while True:
-    command2 = input("C:\\System32\\Stage2> ")
+    command2 = input("C:\\System32\\Kernel> ")
 
     if command2 == "help":
         print("")
@@ -1050,4 +1074,4 @@ while True:
         show_tasks()
 
     else:
-        print("'" + command2 + "' isnt recognized. Please try typing something valid. A short message from clippy - DO YOUR WORK; STOP MESSING AROUND!!")
+        print("'" + command2 + "' isnt recognized. Please try typing something valid. A short message from Elias - DO YOUR WORK; STOP MESSING AROUND!!")
