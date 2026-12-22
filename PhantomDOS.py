@@ -227,9 +227,7 @@ print("")
 print("Clippy - You can first type help or apps to obtain more commands. Try checking out apps or command! Have fun with your new PC! ")
 print("")
 print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
-print("Psst, hey I'm ELias, you may be wondering who I am and why I'm in your PC. Go to apps and read all of the documents!")
-print("")
-print("Open all the apps, please!")
+print("Psst, hey I'm ELias, you may be wondering who I am and why I'm in your PC. Go to apps and check everything out, there is important info there.")
 print("")
 print("I'm gonna need you to help me leave. Try typing the 'exit' command, clippy won't allow you to leave! I was stuck in here, just like you.")
 print("")
@@ -255,23 +253,15 @@ while True:
 
     elif command == "kernel_start":
         print("")
-        user_stage2_confirm = int(input("Thank you, choose quickly, clippy will terminate my process, destroying the only hope of you escaping. Type 1 for yes and 2 for no: "))
-        if user_stage2_confirm == 1:
+        user_stage2_confirm = input("Thank you, choose quickly, clippy will terminate my process, destroying the only hope of you escaping. Type 1 to enter the Kernel: ")
+        if user_stage2_confirm == "1":
             print("Entering the kernel")
             spin(2)
             break
 
-
-        elif user_stage2_confirm == 2:
-            print("Alright, going back.")
-            print("")
-            input("Press enter to go back: ")
-
         else:
             print("Type either one of the options!")
         
-        
-
 
     elif command == "lock":
         print("Locking PhantomDOS...")
@@ -743,7 +733,7 @@ while True:
 
     else:
         print("'" + command + "'" + " is not recognized as an internal or external command. Try typing help to talk to Clippy! Y0U N##@ #e!P")
-#This is the dict for all of the tasks, obsiosly they all start out as false
+#This is the dict for all of the tasks, obsiosly they all start out as false, since the user hasnt started them yet bro
 verify_identity = False
 calibrate_calculator = False
 clean_documents = False
@@ -753,7 +743,6 @@ lock_it_down = False
 register_backup = False
 report_previous_user = False
 accept_terms = False
-final_handshake = False
 #SPacer
 
 remaining_documents = ["Help_me.txt", "How_do_I_even_leave.txt", "I_give_up.txt", "How_to_escape.txt", "All_about_me.txt"]
@@ -763,7 +752,7 @@ backup_password = ""
 def show_tasks():
     global verify_identity, calibrate_calculator, clean_documents, silence_contact
     global sync_clock, lock_it_down, register_backup, report_previous_user
-    global accept_terms, final_handshake
+    global accept_terms
     global userpassword, backup_username, backup_password
 
     while True:
@@ -777,7 +766,6 @@ def show_tasks():
             "Register a Backup User",
             "Report the Previous User",
             "Accept Terms",
-            "Final Handshake",
         ]
         task_flags = [
             verify_identity,
@@ -789,7 +777,6 @@ def show_tasks():
             register_backup,
             report_previous_user,
             accept_terms,
-            final_handshake,
         ]
 
         task_labels = []
@@ -807,7 +794,7 @@ def show_tasks():
 
         task_index = task_labels.index(task_choice)
 
-        if task_index <= 7 and task_flags[task_index]:
+        if task_flags[task_index]:
             print("")
             print("Clippy - You already finished that one. Don't get cocky.")
             print("")
@@ -862,13 +849,13 @@ def show_tasks():
 
         elif task_index == 2:
             print("")
-            print("Elias - Delete every document. Clippy dosen't need to read those.")
+            print("Elias - Delete every document. Clippy probably shouldn't be reading those.")
             print("")
             input("Press Enter to continue: ")
             while True:
                 if len(remaining_documents) == 0:
                     print("")
-                    print("Elias - All clean. There was never anything here.")
+                    print("Elias - All clean. There was never anything here. Right? *Winks. ")
                     clean_documents = True
                     break
                 doc_choice = arrow_selector(pyfiglet.figlet_format("Documents", font="doom") + "\nSelect a document to delete:", remaining_documents + ["Go back"])
@@ -906,7 +893,7 @@ def show_tasks():
 
         elif task_index == 4:
             print("")
-            print("Elias - The system clock is stuck at 3:00 AM. Fix it by entering the real time. (Enter 2:30 PM, the time of PhantomDOS's creation. Type it in military time!)")
+            print("Elias - The system clock is stuck at 3:00 AM. Fix it by entering the real time. (Enter 2:30 PM, the time of PhantomDOS's creation. Type it in military time with the colon!)")
             print("")
             while True:
                 clock_input = input("Enter the current time in 24 hour format (HH:MM) or type back: ")
@@ -1007,9 +994,27 @@ def show_tasks():
             print("")
             input("Press Enter to go back: ")
 
-        else:
+        elif task_index == 8:
             print("")
-            print("Clippy - Not yet. Finish the other tasks first and I will tell you when this one is ready.")
+            print("=== Terms and Conditions ===")
+            print("")
+            print("By accepting, you sign away your soul to PhantomDOS, but gain the oppertunity to be able to leave.")
+            print("You as the user, so " + username + " willfully choose to fight with clippy.")
+            print("There may be chances that your memories get reset, and oppertunities to cause permenant damage to your soul")
+            print("But, you also gain the chance to fight back against clippy and win your freedom!")
+            print("Elias - Come on, this is your one and only chance to beat Clippy and escape!")
+            print("")
+            input("Press Enter once you have read the terms: ")
+            terms_choice = arrow_selector(pyfiglet.figlet_format("Terms", font="doom") + "\nDo you accept the terms and conditions?", ["Accept", "Decline"])
+            if terms_choice == "Accept":
+                print("")
+                print("Accepting terms...")
+                spin(2)
+                print("Terms accepted.")
+                accept_terms = True
+            else:
+                print("")
+                print("You declined the terms.")
             print("")
             input("Press Enter to go back: ")
 
@@ -1030,15 +1035,17 @@ print("In this stage, you will have to complete a few tasks to fight PhantomDOS.
 print("")
 print("Elias Verrow -  Shh, don't make too much noise. Clippy can hear us! Right now, we are in the kernel. I hope that you explored through and read everything previously correctly, you will need the info to start")
 print("")
-print("Complete a couple tasks and we'll be prepared to fight clippy! Your soul is on the line.")
+print("Your soul is on the line.")
 print("")
 print("Mine? The person talking to you is a backup of my soul. I've escaped multiple years ago! I wonder what Elias would be doing now, probably with his grandkids. *Wipes eyes")
 print("")
-print("It's ok, its just that it's just that I know this is all my fault, but I can't do anything about it")
+print("It's ok, its just that I know this is all my fault, but I can't do anything about it")
+print("")
+print("Type 'tasks' to start them! Once you finish, we can continue and make a plan!")
 print("")
 input("Press enter to start: ")
-print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
 spin(2)
+print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
 print("")
 print("")
 print("")
@@ -1072,6 +1079,21 @@ while True:
 
     elif command2 == "tasks" or command2 == "task":
         show_tasks()
+        if verify_identity and calibrate_calculator and clean_documents and silence_contact and sync_clock and lock_it_down and register_backup and report_previous_user and accept_terms:
+            break
 
     else:
         print("'" + command2 + "' isnt recognized. Please try typing something valid. A short message from Elias - DO YOUR WORK; STOP MESSING AROUND!!")
+
+print("")
+print("Elias - great job, now we got to create a plan to fight Clippy!")
+print("Champy, I've got to be honest with you, Clippy isn't who you probably think he is.")
+print("He isn't some evil monster, created entirely in code")
+print("Rather, he was one of my co-workers, Devin.")
+print("Remeber the chat where Austin says that PhantomDOS was a Neural cache?")
+print("Well, thats what Clippy is.")
+print("We wanted an AI Virtual assistant who could help users explore computing, but we were ahead of our time")
+print("So we attempted to upload Devin's brain to the Phantom project, but corrputed him by accident. In the end, the government shut us down.")
+print("But the only way Devin survives is in Phantom.")
+print("So, I understand that he trapped you, but I'm gonna need you to understand that Devin dosen't know any better, as he's been trapped in here for a very long time.")
+print("Anyway, lets go! We should't be wasting time here.")
