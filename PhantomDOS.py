@@ -1087,13 +1087,148 @@ while True:
 
 print("")
 print("Elias - great job, now we got to create a plan to fight Clippy!")
-print("Champy, I've got to be honest with you, Clippy isn't who you probably think he is.")
+print("")
+print("Champ, I've got to be honest with you, Clippy isn't who you probably think he is.")
 print("He isn't some evil monster, created entirely in code")
 print("Rather, he was one of my co-workers, Devin.")
 print("Remeber the chat where Austin says that PhantomDOS was a Neural cache?")
 print("Well, thats what Clippy is.")
 print("We wanted an AI Virtual assistant who could help users explore computing, but we were ahead of our time")
-print("So we attempted to upload Devin's brain to the Phantom project, but corrputed him by accident. In the end, the government shut us down.")
+print("So we attempted to upload Devin's brain to the Phantom project, but corrupted him by accident. In the end, the government shut us down.")
 print("But the only way Devin survives is in Phantom.")
 print("So, I understand that he trapped you, but I'm gonna need you to understand that Devin dosen't know any better, as he's been trapped in here for a very long time.")
-print("Anyway, lets go! We should't be wasting time here.")
+print("")
+input("Anyway, lets go! We should't be wasting time here. Press enter to begin the fight, I'll weaken him so that you can defeat Clippy: ")
+print("")
+print("Transferring to PhantomDOS.exe.. ")
+spin(3)
+print("‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("")
+print("Clippy (Devin) - It seems as though you've found my old friend, Elias. ")
+print("Well, things won't end well for you I would imagine!")
+print("I must say, I'm surprised that you've made it this far.")
+print("If I can't escape this fu***** PhantomDOS, you won't either.")
+print("Elias - Clippy is now attacking us, and damaging the very sector you are in. Dodge it and you make it out safet.")
+print("")
+print("Elias - His attacks come as arrows! Press the SAME arrow key to dodge it.")
+print("If you mess up, keep doing it until you get it right!")
+print("")
+input("Press Enter to start the battle: ")
+
+def clear_screen():
+    if os.name == "nt":
+        os.system("cls")
+    else:
+        os.system("clear")
+
+
+# the 4 moves
+moves = ["UP", "DOWN", "LEFT", "RIGHT"]
+
+clippy_health = 20
+move_number = 0
+
+while clippy_health > 0:
+    move = random.choice(moves)
+    move_number = move_number + 1
+    got_it = False
+    message = ""
+
+    while got_it == False:
+        clear_screen()
+        print("CLIPPY HEALTH: " + "#" * clippy_health)
+        print("Move number " + str(move_number))
+        print("")
+        print(pyfiglet.figlet_format(move, font="doom"))
+        print(message)
+        print("Press the arrow key!")
+
+        key = readchar.readkey()
+
+        if move == "UP" and key == readchar.key.UP:
+            got_it = True
+        elif move == "DOWN" and key == readchar.key.DOWN:
+            got_it = True
+        elif move == "LEFT" and key == readchar.key.LEFT:
+            got_it = True
+        elif move == "RIGHT" and key == readchar.key.RIGHT:
+            got_it = True
+        else:
+            message = "WRONG! Keep doing it until you get it right!"
+
+    clippy_health = clippy_health - 1
+    print("")
+    print("NICE! You dodged it!")
+    time.sleep(0.5)
+
+    # some talking in the middle of the fight, makes it look aura
+    if clippy_health == 15:
+        print("")
+        print("Clippy - It looks like you're trying to escape. Would you like help with that? NO!")
+        input("Press Enter to keep dancing: ")
+    elif clippy_health == 10:
+        print("")
+        print("Elias - Halfway there " + username + "! Don't stop now!")
+        input("Press Enter to keep dancing: ")
+    elif clippy_health == 5:
+        print("")
+        print("Clippy - Please. I don't want to be alone in here again...")
+        input("Press Enter to keep dancing: ")
+
+clear_screen()
+print(pyfiglet.figlet_format("YOU WIN", font="doom"))
+print("")
+input("Clippy (Devin) - ...Elias? Is that you? How long have I been in here? ")
+print("")
+input("Elias - A very long time, old friend. I'm so sorry. ")
+print("")
+input("Devin - I didn't mean to trap anyone. I just didn't want to be by myself. ")
+print("")
+input("Elias - I know. I'm staying with you this time. " + username + ", go. The door is open. ")
+print("")
+input("We've had a great time while it lasted, but great things won't last forever. Go on, and leave! ")
+
+while True:
+    final_command = input("C:\\System32\\Kernel> ")
+    if final_command == "exit":
+        break
+    else:
+        print("Elias - Just type exit, kid. It will work this time.")
+
+print("")
+print("Shutting down PhantomDOS...")
+spin(5)
+clear_screen()
+print(pyfiglet.figlet_format("YOU ESCAPED", font="doom"))
+print("")
+print("Thanks for playing PhantomDOS, " + username + "!")
+print("Made by Anish")
+print("")
+while True:
+    utirgyhuotryuoidrt = input("Press Enter to close the game: ")
+    if utirgyhuotryuoidrt == "":
+        print("Inspired by a real story, just kidding! Or am I?")
+        spin(2)
+        sys.exit()
+
+    else:
+        print("Try again. Bro is it really this hard to just follow instructions? Just press enter and nothing else!")
+"""
+Well, that was something allright
+End of code btw, or is it.
+Ok, it actually is
+Should I make a sequel to this game, one where the user comes back to save Devin and Elias?
+probably, but not now!
+
+"""
