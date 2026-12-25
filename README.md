@@ -24,35 +24,8 @@ From the award winning Anish Studios (not real, for copyright reasons). Enjoy th
 - readchar (for the arrow keys)
 
 ## How to run it
-You need Python installed.
-Should work on MacOS, Windows or Linux
-Once python is installed, any new(ish) version of python should be fine.
 
-
-
-In your terminal, run:
-For Windows:
-  py -m pip install readchar pyfiglet
-
-For MacOS:
-  python3 -m venv venv
-  source venv/bin/activate
-  pip install readchar pyfiglet
-  
-  
-For Linux:
-  python3 -m venv venv
-  source venv/bin/activate
-  pip install readchar pyfiglet
-
-
-  
-Else:
-  I really don't know what other OS you would be using? SkyOS? 
-
-
-After you are done running the commands, it should (Keyword being "Should") be as easy as just opening the PhantomDOS.py file. 
-
+Just download the PhantomDOS.exe file from the releases page. It should work in Windows without having python installed!
 
 ## Screenshots
 <img width="921" height="523" alt="image" src="https://github.com/user-attachments/assets/6a399343-9b43-49ed-94a9-e5d5f9d8de54" />
