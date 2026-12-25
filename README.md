@@ -50,6 +50,10 @@ For Linux:
 Else:
   I really don't know what other OS you would be using? SkyOS? 
 
+
+After you are done running the commands, it should (Keyword being "Should") be as easy as just opening the PhantomDOS.py file. 
+
+
 ## Screenshots
 <img width="921" height="523" alt="image" src="https://github.com/user-attachments/assets/6a399343-9b43-49ed-94a9-e5d5f9d8de54" />
 
