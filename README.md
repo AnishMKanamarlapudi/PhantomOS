@@ -1,10 +1,32 @@
-(Warning! Spoilers Ahead)
-This game is placed in the early 90's, running in PhandomDOS. You find out the beginnings of the operating system, and are allowed to explore. However, you discover that applications aren't the only things in this computer, remnants of a previous life exist too. With Clippy, your virtual assistant, you set out to explore and find out more about this person. However, Clippy won't be on your side all the time, especially after you anger him. Can you escape the inside, or get your soul trapped inside alongside him. 
+# PhantomDOS
 
-From the awardwinning Anish Studios(Not real for copyright reasons):
-Enjoy the game.
+A game about exploring an old computer from the early 90s, long before GUIs existed.
 
-Non-Spoiler recap
-[This game is basically you as a user exploring your computer in PhantomDOS, lomg before Gui's existed. However, you learn the twisted fate about the things you encounter during the time on your computer. This takes a long time t
+## What is it? (no spoilers)
+You're a user exploring your computer in PhantomDOS. As you spend time on it, you learn the twisted fate behind the things you find. It takes a long time to finish!
 
-o finish btw! Hope you enjoy my game!]
+## The story (spoilers ahead!)
+You find out how the operating system began, and you're free to explore. But apps aren't the only things on this computer. Pieces of a past life are in there too.
+
+With Clippy, your virtual assistant, you set out to learn more about this person. But Clippy won't always be on your side, especially after you make him angry. Can you escape, or will your soul get trapped inside with him?
+
+From the award winning Anish Studios (not real, for copyright reasons). Enjoy the game!
+
+## What's inside
+- A lock screen with a password
+- A tutorial with Clippy
+- A command prompt (help, time, apps, lock, exit, calculator)
+- Menus you move through with the arrow keys
+- Creepy documents to read
+
+## Made with
+- Python
+- readchar (for the arrow keys)
+
+## How to run it
+You need Python installed.
+
+## Screenshots
+
+## AI disclosure
+I didn't use any Ai on my prohject, but I did take advice from my peers in school, my teacher and used online tutorials to code my game!
