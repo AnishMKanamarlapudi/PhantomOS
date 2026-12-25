@@ -25,6 +25,23 @@ From the award winning Anish Studios (not real, for copyright reasons). Enjoy th
 
 ## How to run it
 You need Python installed.
+Should work on MacOS, Windows or Linux
+Once python is installed, any new(ish) version of python should be fine.
+In your terminal, run:
+For Windows:
+  py -m pip install readchar pyfiglet
+
+For MacOS:
+  python3 -m venv venv
+  source venv/bin/activate
+  pip install readchar pyfiglet
+  
+For Linux:
+  python3 -m venv venv
+  source venv/bin/activate
+  pip install readchar pyfiglet
+Else:
+  I really don't know what other OS you would be using? SkyOS? 
 
 ## Screenshots
 
